@@ -1,2 +1,6 @@
-# DSA
-My Data Structure and Algorithms Journey starts here!
+Nothing in particular here. Anything I find interesting is what I am doing here.
+
+DSA
+System Design
+Solving Technical Questions
+Anything really
