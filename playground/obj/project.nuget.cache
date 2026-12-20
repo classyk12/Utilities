@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "IgB3ZBwqafW5/I1kMKMf42BZGaclPV8zkjWtU96E8Sr0oeQePkf32WFsuPrxQ2Cc/eob39J30OM0/tzl5MbebQ==",
+  "dgSpecHash": "npm4lWm+alU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ADMIN\\Desktop\\playground\\playground\\playground.csproj",
+  "projectFilePath": "C:\\Users\\ADMIN\\Desktop\\projects\\Utilities\\playground\\playground.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ADMIN\\.nuget\\packages\\nunit\\3.0.0\\nunit.3.0.0.nupkg.sha512"
   ],
@@ -10,8 +10,10 @@
     {
       "code": "NU1701",
       "level": "Warning",
-      "warningLevel": 1,
       "message": "Package 'NUnit 3.0.0' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\ADMIN\\Desktop\\projects\\Utilities\\playground\\playground.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\ADMIN\\Desktop\\projects\\Utilities\\playground\\playground.csproj",
       "libraryId": "NUnit",
       "targetGraphs": [
         "net8.0"
